@@ -27,9 +27,9 @@ assets/images/        photos (ambulance, community, care, fields)
 | What | Where |
 |---|---|
 | Any heading or paragraph | `index.html`, search for the text and edit it |
-| Address, email, phone, WhatsApp | `index.html`, the "CONTACT" section and the footer (phone appears 3 times, email 2 times) |
+| Address, email, phone, WhatsApp | `index.html`: the top bar, the "CONTACT" section and the footer (search for the old value and replace every match) |
 | Map location | `index.html`, the `iframe` `src` (change `q=...`), and the "Get Directions" link (`destination=...`) |
-| Colours | `css/style.css`, the `:root` block at the top (`--navy`, `--green`, ...) |
+| Colours | `css/style.css`, the `:root` block at the top (`--green`, `--accent`, `--cream`, ...) |
 | Fonts | `index.html` Google Fonts link + `--serif` / `--sans` in `css/style.css` |
 | Front-page slider photos | `index.html`, the `<img class="slide">` tags inside `.slides` (first one shows first; add or remove tags freely) |
 | A photo | Replace the file in `assets/images/` with one of the same name (landscape, about 1600 px wide, JPG), or change the `src` in `index.html` |
