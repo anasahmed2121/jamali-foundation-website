@@ -62,9 +62,21 @@
           </div>
         </div>
       </div>
-      <div class="hero-media">
-        <img src="assets/images/community.jpg" width="1023" height="682"
-             alt="Smiling girls in blue and white uniforms walking out of their school in Pakistan">
+      <!-- Photo slider: add, remove or reorder <img> tags inside .slides. The first one shows first. -->
+      <div class="hero-media" aria-roledescription="carousel" aria-label="Foundation photos">
+        <div class="slides">
+          <img class="slide active" src="assets/images/ambulance.jpg" width="1200" height="1239" style="object-position: 55% 35%"
+               alt="A Jamali Ambulance Service volunteer standing beside one of the foundation's ambulances in Karachi">
+          <img class="slide" src="assets/images/community.jpg" width="1023" height="682" loading="lazy"
+               alt="Smiling girls in blue and white uniforms walking out of their school in Pakistan">
+          <img class="slide" src="assets/images/care.jpg" width="1024" height="683" loading="lazy"
+               alt="A doctor in a pink headscarf examining a patient at a community clinic in Sindh">
+          <img class="slide" src="assets/images/fields.jpg" width="1024" height="683" loading="lazy"
+               alt="A person walking between newly planted green fields in Sindh, Pakistan">
+        </div>
+        <button class="slide-btn prev" type="button" aria-label="Previous photo">&#8249;</button>
+        <button class="slide-btn next" type="button" aria-label="Next photo">&#8250;</button>
+        <div class="slide-dots" role="group" aria-label="Choose photo"></div>
       </div>
     </section>
 
@@ -135,7 +147,7 @@
             <dl class="contact-list">
               <div><dt>Organization</dt><dd>Jamali Foundation</dd></div>
               <div><dt>Address</dt><dd>Plot GRE 469/C, Joher Street, Off Nishter Road, Karachi, Pakistan</dd></div>
-              <div><dt>Email</dt><dd><a href="mailto:asifjamali2015@gmail.com">asifjamali2015@gmail.com</a></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:info@jamalifoundation.org">info@jamalifoundation.org</a></dd></div>
               <div><dt>Phone</dt><dd><a href="tel:+923002706962">+92 300 2706962</a></dd></div>
             </dl>
             <div class="btn-row">
@@ -177,7 +189,7 @@
           </ul>
         </nav>
         <ul>
-          <li><a href="mailto:asifjamali2015@gmail.com">asifjamali2015@gmail.com</a></li>
+          <li><a href="mailto:info@jamalifoundation.org">info@jamalifoundation.org</a></li>
           <li><a href="tel:+923002706962">+92 300 2706962</a></li>
         </ul>
       </div>

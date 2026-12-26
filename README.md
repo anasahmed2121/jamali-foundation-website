@@ -12,13 +12,13 @@ JavaScript. No build step, no framework, no server.
 ```
 index.html            the whole page (all text lives here)
 css/style.css         colours, fonts, layout, mobile styles
-js/main.js            mobile menu, active menu link, fade-in on scroll, footer year
+js/main.js            front-page photo slider, mobile menu, active menu link, fade-in on scroll, footer year
 assets/logo.png       logo (header)
 assets/logo-light.png logo for the dark footer
 assets/favicon.png    browser tab icon
 assets/apple-touch-icon.png  phone home-screen icon
 assets/share.jpg      picture shown when the link is shared on WhatsApp/Facebook
-assets/images/        the three section photos (community, care, fields)
+assets/images/        photos (ambulance, community, care, fields)
 .nojekyll             tells GitHub Pages to serve the files as they are
 ```
 
@@ -31,6 +31,7 @@ assets/images/        the three section photos (community, care, fields)
 | Map location | `index.html`, the `iframe` `src` (change `q=...`), and the "Get Directions" link (`destination=...`) |
 | Colours | `css/style.css`, the `:root` block at the top (`--navy`, `--green`, ...) |
 | Fonts | `index.html` Google Fonts link + `--serif` / `--sans` in `css/style.css` |
+| Front-page slider photos | `index.html`, the `<img class="slide">` tags inside `.slides` (first one shows first; add or remove tags freely) |
 | A photo | Replace the file in `assets/images/` with one of the same name (landscape, about 1600 px wide, JPG), or change the `src` in `index.html` |
 | Logo | Replace `assets/logo.png` (square PNG with transparent corners, 512x512) and `assets/logo-light.png` (white version for the dark footer) |
 

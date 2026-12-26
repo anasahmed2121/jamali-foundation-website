@@ -51,6 +51,48 @@
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('visible'); });
   }
 
+  // Hero photo slider: changes photo every 5 seconds, pauses on hover or keyboard focus
+  var hero = document.querySelector('.hero-media');
+  var slides = hero ? hero.querySelectorAll('.slide') : [];
+  if (slides.length > 1) {
+    var dotsBox = hero.querySelector('.slide-dots');
+    var current = 0, timer = null;
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var dots = Array.prototype.map.call(slides, function (img, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Show photo ' + (i + 1));
+      b.addEventListener('click', function () { show(i); restart(); });
+      dotsBox.appendChild(b);
+      return b;
+    });
+    function show(i) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach(function (s, k) { s.classList.toggle('active', k === current); });
+      dots.forEach(function (d, k) { d.setAttribute('aria-current', k === current ? 'true' : 'false'); });
+    }
+    function start() { if (!still && !timer) timer = setInterval(function () { show(current + 1); }, 5000); }
+    function stop() { clearInterval(timer); timer = null; }
+    function restart() { stop(); start(); }
+    hero.querySelector('.prev').addEventListener('click', function () { show(current - 1); restart(); });
+    hero.querySelector('.next').addEventListener('click', function () { show(current + 1); restart(); });
+    hero.addEventListener('mouseenter', stop);
+    hero.addEventListener('mouseleave', start);
+    hero.addEventListener('focusin', stop);
+    hero.addEventListener('focusout', start);
+    // swipe on phones
+    var x0 = null;
+    hero.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    hero.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) { show(current + (dx < 0 ? 1 : -1)); restart(); }
+      x0 = null;
+    });
+    show(0);
+    start();
+  }
+
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
