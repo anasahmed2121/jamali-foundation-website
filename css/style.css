@@ -75,6 +75,10 @@ ul { list-style: none; margin: 0; padding: 0; }
 .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ---------- Hero (full-width photo slider) ---------- */
+/* Banner strip under the menu: whole image, never cropped */
+.banner-strip { background: #fff; border-bottom: 1px solid var(--line); }
+.banner-strip img { display: block; width: 100%; max-width: 1200px; height: auto; margin: 0 auto; }
+
 .hero { position: relative; min-height: min(640px, 82vh); display: flex; align-items: center; overflow: hidden; background: var(--green-dark); color: #fff; }
 .hero .slides { position: absolute; inset: 0; }
 .hero .slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.2s ease; }

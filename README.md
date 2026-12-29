@@ -31,6 +31,7 @@ assets/images/        photos (ambulance, community, care, fields)
 | Map location | `index.html`, the `iframe` `src` (change `q=...`), and the "Get Directions" link (`destination=...`) |
 | Colours | `css/style.css`, the `:root` block at the top (`--green`, `--accent`, `--cream`, ...) |
 | Fonts | `index.html` Google Fonts link + `--serif` / `--sans` in `css/style.css` |
+| Banner strip under the menu | Replace `assets/images/banner.jpg` (wide JPG, about 1075x424 or larger, same shape), or delete the `<div class="banner-strip">` block in `index.html` to remove it |
 | Front-page slider photos | `index.html`, the `<img class="slide">` tags inside `.slides` (first one shows first; add or remove tags freely) |
 | A photo | Replace the file in `assets/images/` with one of the same name (landscape, about 1600 px wide, JPG), or change the `src` in `index.html` |
 | Logo | Replace `assets/logo.png` (square PNG with transparent corners, 512x512) and `assets/logo-light.png` (white version for the dark footer) |
