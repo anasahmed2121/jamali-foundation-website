@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body id="home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -61,17 +61,17 @@
   </header>
 
   <main id="main">
-    <!-- ============ BANNER STRIP (shown whole, under the menu) ============ -->
-    <div class="banner-strip">
-      <img src="assets/images/banner.jpg" width="1075" height="424"
-           alt="Jamali Foundation banner: Transforming lives with your Zakat. Ambulance, medical care and food support. Plot GRE 469/C, Joher Street, Off Nishter Road, Karachi. Tel 021-34127370, 0300-2706962, info@jamalifoundation.org, www.jamalifoundation.org">
-    </div>
-
     <!-- ============ HERO with photo slider ============ -->
     <!-- To change slider photos: add, remove or reorder the <img class="slide"> tags. The first one shows first. -->
-    <section class="hero hero-media" aria-labelledby="hero-title" aria-roledescription="carousel">
+    <section class="hero hero-media is-plain" aria-labelledby="hero-title" aria-roledescription="carousel">
       <div class="slides">
-        <img class="slide active" src="assets/images/ambulance.jpg" width="1200" height="1239" style="object-position: 60% 30%"
+        <!-- Banner slide: shown whole, with no text or shade over it (class "slide-plain") -->
+        <div class="slide slide-plain active">
+          <img class="slide-plain-bg" src="assets/images/banner.jpg" alt="" aria-hidden="true">
+          <img class="slide-plain-img" src="assets/images/banner.jpg" width="1075" height="424"
+               alt="Jamali Foundation banner: Transforming lives with your Zakat. Ambulance, medical care and food support. Plot GRE 469/C, Joher Street, Off Nishter Road, Karachi. Tel 021-34127370, 0300-2706962, info@jamalifoundation.org, www.jamalifoundation.org">
+        </div>
+        <img class="slide" src="assets/images/ambulance.jpg" width="1200" height="1239" style="object-position: 60% 30%"
              alt="A Jamali Ambulance Service volunteer standing beside one of the foundation's ambulances in Karachi">
         <img class="slide" src="assets/images/blood-bank-coming-soon-v2.jpg" width="1920" height="820" loading="lazy" style="object-position: 85% 50%"
              alt="Jamali Foundation Blood Bank, coming soon (under construction)">
@@ -230,6 +230,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=6"></script>
+  <script src="js/main.js?v=7"></script>
 </body>
 </html>

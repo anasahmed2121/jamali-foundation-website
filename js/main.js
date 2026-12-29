@@ -69,6 +69,7 @@
     function show(i) {
       current = (i + slides.length) % slides.length;
       slides.forEach(function (s, k) { s.classList.toggle('active', k === current); });
+      hero.classList.toggle('is-plain', slides[current].classList.contains('slide-plain'));
       dots.forEach(function (d, k) { d.setAttribute('aria-current', k === current ? 'true' : 'false'); });
     }
     function start() { if (!still && !timer) timer = setInterval(function () { show(current + 1); }, 5000); }
