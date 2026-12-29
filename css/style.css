@@ -79,12 +79,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 .hero .slides { position: absolute; inset: 0; }
 .hero .slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.2s ease; }
 .hero .slide.active { opacity: 1; }
-/* Banner slide: whole image on a blurred copy of itself; text and shade hidden while it shows */
-.hero .slide-plain { background: var(--green-dark); overflow: hidden; }
-.slide-plain-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(22px) brightness(.8); transform: scale(1.15); }
-.slide-plain-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-.hero-shade, .hero-inner { transition: opacity .6s ease, visibility .6s; }
-.hero.is-plain .hero-shade, .hero.is-plain .hero-inner { opacity: 0; visibility: hidden; }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,38,26,.85) 0%, rgba(12,38,26,.6) 42%, rgba(12,38,26,0) 62%); }
 .hero-inner { position: relative; z-index: 2; padding: 80px 0 90px; }
 .hero-text { max-width: 600px; }
